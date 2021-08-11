@@ -1,5 +1,3 @@
-# Messenger API Documentation
-
 ## Endpoint URL
 <pre><code>Send a POST request to => http://localhost:4000/api/v1/dialog-flow</code></pre>
 
