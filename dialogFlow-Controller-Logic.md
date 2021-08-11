@@ -1,5 +1,3 @@
-# dialogFlow Controller Logic
-
 ## Type of interactions with user
 1. Small talk - _Interactions that do not require data from database to be written or read_
 2. Find available appointments - _User inquires about available appointment times_ - **READ FROM DATABASE**
