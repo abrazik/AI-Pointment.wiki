@@ -10,8 +10,8 @@
 4. POST request is received on server
 5. Intent is read from response
 6. POST request response message, and response context, is formatted into JSON
-7. POST request is forwarded to user
-8. POST request is received by user
+7. JSON response is sent to user
+8. POST request response is received by user
 9. Chat response is added to BOT side of message conversation
 
 ### 2. Find available appointments interaction flow
@@ -23,7 +23,7 @@
 6. Available appointments are read from database
 7. Available appointments, response message, and response context are formatted into JSON
 8. JSON sent to user from server
-9. POST request is received by user
+9. POST request response is received by user
 10. Chat response is added to BOT side of message conversation
 
 ### 3. Schedule an available appointment
@@ -36,7 +36,7 @@
 6. Appointment is written to database
 7. Appointment time and date, response message, and response context are formatted into JSON
 8. JSON sent to user from server
-9. POST request is received by user
+9. POST request response is received by user
 10. Chat response is added to BOT side of message conversation
 ***
 ## POST request response JSON format
